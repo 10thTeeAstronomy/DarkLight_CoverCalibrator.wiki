@@ -1,0 +1,38 @@
+# Overview
+
+The **DarkLight Cover/Calibrator (DLC)** is a DIY project to build a motorized telescope cover, flat panel, or a combined flip-flat system. Designed for versatility and modularity, the DLC supports a variety of setups:
+
+- **Light Panel Only** – Wall-mounted calibration panel (no servo)  
+- **Servo Cover Only** – Flip cover for sky flats or darks  
+- **Flip-Flat Combo** – Integrated servo and light panel system
+
+Optional **dew heating** reduces the need for additional equipment and cabling. The DLC is compatible with both **ASCOM** and **INDI** platforms, enabling seamless automation through:
+
+- The **DLC Windows app** (ASCOM only)
+- ASCOM automation software (via the **ICoverCalibrator** driver)
+- The **INDI** platform for Linux/macOS users
+
+### Features
+
+- Build as a **standalone cover**, **light panel**, or **combination flip-flat** mechanism
+- **Optional physical buttons** for manual servo and light control
+- **Multi-servo capable** with dual independent angle support
+- 7 **servo easing options** (ease-in/out and linear)
+- **Adjustable servo speed**
+- **Optional dual-channel dew heater** with built-in safety
+- **ASCOM** and **INDI** driver support
+- Up to **270-degree movement** range
+- **Reverse voltage protection** on 12VDC input
+- Save **brightness and position** to EEPROM
+- **Electronically adjustable brightness control**
+- **Smooth illumination circuit** (eliminates PWM banding)
+- Save **broadband and narrowband calibration values**
+
+---
+
+> ⚠️ While the DLC **does NOT** make the telescope weatherproof or dustproof, it provides hands-off control and dark/light calibration for astrophotography in the field or an observatory.
+
+**Required Skills:**
+- Basic electronics (soldering, reading schematics)
+- Arduino programming
+- Familiarity with 3D printing and STL file handling
