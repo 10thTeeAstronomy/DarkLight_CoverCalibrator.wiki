@@ -1,18 +1,41 @@
 # DarkLight Cover/Calibrator (DLC) Wiki
 
-Welcome to the **DarkLight Cover/Calibrator** wiki. This DIY project offers a servo motor, light panel, and dew heater system controlled by an Arduino Nano or compatible microcontroller. It provides a fully automated calibration and protection system for telescopes, compatible with both ASCOM and INDI platforms.
+Welcome to the **DarkLight Cover/Calibrator** wiki.
+
+The **DarkLight Cover/Calibrator (DLC)** is a DIY project to build a motorized telescope cover, flat panel, or a combined flip-flat system. Designed for versatility and modularity, the DLC supports a variety of setups:
+
+- **Light Panel Only** – Wall-mounted calibration panel (no servo)  
+- **Servo Cover Only** – Flip cover for sky flats and darks  
+- **Flip-Flat Combo** – Integrated servo and light panel system
+
+The DLC is compatible with both **ASCOM** and **INDI** platforms, enabling seamless automation through:
+
+- The **DLC Windows app** (ASCOM only)
+- ASCOM automation software (via the **ICoverCalibrator** driver)
+- The **INDI** platform for Linux/macOS users
+
+Optional **dew heating** reduces the need for additional equipment and cabling.
+
+> ⚠️ While the DLC **does NOT** make the telescope weatherproof or dustproof, it provides hands-off control and dark/light calibration for astrophotography in the field or an observatory.
 
 ---
 
 ## 🔧 Project Features
 
-- Servo-based automated dust cover
-- EL panel or LED light source for flat field calibration
-- Dual dew heater channel support
-- All-in-one firmware with user-defined settings
+- Build as a **standalone cover**, **light panel**, or **combination flip-flat** mechanism
+- **Optional physical buttons** for manual servo and light control
+- **Multi-servo capable** with dual independent angle support
+- 7 **servo easing options** (ease-in/out and linear)
+- **Adjustable servo speed**
+- **Optional dual-channel dew heater** with built-in safety
+- **ASCOM** and **INDI** driver support
+- Up to **270-degree movement** range
+- **Reverse voltage protection** on 12VDC input
+- Save **brightness and position** to EEPROM
+- **Electronically adjustable brightness control**
+- **Smooth illumination circuit** (eliminates PWM banding)
+- Save **broadband and narrowband calibration values**
 - 3D printed assembly tailored to several telescope types
-- Manual and automatic control modes
-- ASCOM and INDI driver support
 
 ---
 
@@ -36,7 +59,7 @@ Welcome to the **DarkLight Cover/Calibrator** wiki. This DIY project offers a se
 
 To support continued development and maintenance of the DLC project:
 
-**PayPal:** [paypal.me/natanwoelfle](https://paypal.me/natanwoelfle)  
+**PayPal:** [paypal.me/natanwoelfle](https://paypal.me/natanwoelfle) _(opens in new tab)_  
 **Crypto:** BTC, ETH, LTC, USDC, LINK, SHIB, SOL, XRP, AVAX (Contact for addresses)
 
 **Special thanks to:**
@@ -53,4 +76,3 @@ This project is released “as is” for personal, academic, or non-commercial u
 
 **License:** Creative Commons Attribution-NonCommercial  
 Commercial use is prohibited without written permission.
-
