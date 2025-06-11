@@ -22,3 +22,5 @@ Optional **dew heating** reduces the need for additional equipment and cabling.
 - Basic electronics (soldering, reading schematics)
 - Arduino programming
 - Familiarity with 3D printing and STL file handling
+
+---
