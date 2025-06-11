@@ -1,4 +1,8 @@
-# DarkLight Cover/Calibrator (DLC) Wiki
+<h2>
+    <span style="display: inline-flex; align-items: center;">
+    <img src="../images/DLC_Icon.png?v_DATE" alt="DLC Icon" width="60" style="margin-right: 10px;"/> DarkLight Cover/Calibrator (DLC) Wiki
+    </span>
+</h2>
 
 Welcome to the **DarkLight Cover/Calibrator** wiki. This wiki serves as the complete user manual for the DLC project. It guides you through every aspect of the system — from understanding the core components and selecting the appropriate parts, to assembling the hardware, configuring the firmware, operating the device via software or manually, and troubleshooting common issues. Whether you're building the DLC for the first time or looking to fine-tune its advanced features, you'll find all the information you need right here.
 
