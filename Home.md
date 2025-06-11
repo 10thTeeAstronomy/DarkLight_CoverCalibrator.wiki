@@ -1,6 +1,6 @@
 <h2>
     <span style="display: inline-flex; align-items: center;">
-    <img src="../images/DLC_Icon.png?v_DATE" alt="DLC Icon" width="60" style="margin-right: 10px;"/> DarkLight Cover/Calibrator (DLC) Wiki
+    <img src="./images/DLC_Icon.png?v_DATE" alt="DLC Icon" width="60" style="margin-right: 10px;"/> DarkLight Cover/Calibrator (DLC) Wiki
     </span>
 </h2>
 
