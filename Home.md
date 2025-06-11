@@ -8,24 +8,6 @@ Welcome to the **DarkLight Cover/Calibrator** wiki. This wiki serves as the comp
 
 ---
 
-The **DarkLight Cover/Calibrator (DLC)** is a DIY project to build a motorized telescope cover, flat panel, or a combined flip-flat system. Designed for versatility and modularity, the DLC supports a variety of setups:
-
-- **Light Panel Only** – Wall-mounted calibration panel (no servo)  
-- **Servo(s) Cover Only** – Flip cover for sky flats and darks  
-- **Flip-Flat Combo** – Integrated servo and light panel system
-
-The DLC is compatible with both **ASCOM** and **INDI** platforms, enabling seamless automation through:
-
-- The **DLC Windows app** (ASCOM only)
-- ASCOM automation software (via the **ICoverCalibrator** driver)
-- The **INDI** platform for Linux/macOS users
-
-Optional **dew heating** reduces the need for additional equipment and cabling.
-
-> ⚠️ While the DLC **does NOT** make the telescope weatherproof or dustproof, it provides hands-off control and dark/light calibration for astrophotography in the field or an observatory.
-
----
-
 ## 🔧 Project Features
 
 - Build as a **standalone cover**, **light panel**, or **combination flip-flat** mechanism
@@ -81,4 +63,5 @@ To support continued development and maintenance of the DLC project:
 This project is released “as is” for personal, academic, or non-commercial use only. Use at your own risk. No warranties are provided. You are responsible for verifying all designs and firmware settings before use.
 
 **License:** Creative Commons Attribution-NonCommercial  
-Commercial use is prohibited without written permission.
+Commercial use is prohibited without written permission.  
+  For full details, [view the LICENSE](../../blob/master/LICENSE.md). _(opens in new tab)_
