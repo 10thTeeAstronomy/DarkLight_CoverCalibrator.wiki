@@ -115,7 +115,7 @@ Refer to the [Manual Operation](Manual-Operation) section for detailed behavior.
 ---
 
 <div align="center">
-  <b>Previous:</b> <a href="Building-the-DLC">Building the DLC</a> | <b>Next:</b> <a href="Schematics">Schematics</a>
+  <b>Previous:</b> <a href="Building_the_DLC">Building the DLC</a> | <b>Next:</b> <a href="Schematics">Schematics</a>
 </div>
 
 ---
