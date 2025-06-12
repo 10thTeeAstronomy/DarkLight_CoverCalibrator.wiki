@@ -32,7 +32,7 @@ Welcome to the **DarkLight Cover/Calibrator** wiki. This wiki serves as the comp
 - [[Overview]]
 - [[Building the DLC]]
 - [[Schematics]]
-- [[Parts List]]
+- [[Parts List & Hardware]]
 - [[Assembly Instructions]]
 - [[Firmware Setup]]
 - [[Windows Application]]
