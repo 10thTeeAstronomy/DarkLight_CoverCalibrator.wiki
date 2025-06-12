@@ -16,6 +16,10 @@ The system is composed of 5 primary schematic sections:
 
 At its core, you need the Arduino schematic. From there, choose to add all or omit any components you do not need.
 
+<span style="display: inline-flex; align-items: center;">
+    <img src="https://github.com/iwannabswiss/DarkLight_CoverCalibrator/blob/master/schematics/THT/dlc_full_schem.png?v_DATE" alt="Arduino Schematic" style="padding-bottom: 20px;"/>
+</span>
+
 ---
 
 ## 1️⃣ Main Power & Arduino Core
@@ -26,7 +30,7 @@ At its core, you need the Arduino schematic. From there, choose to add all or om
 - Optional reset pull-up circuit to disable auto-reset
 
 <span style="display: inline-flex; align-items: center;">
-    <img src="../DarkLight_CoverCalibrator/schematics/THT/arduino_schem.png?v_DATE" alt="Arduino Schematic" style="padding-bottom: 20px;"/>
+    <img src="https://github.com/iwannabswiss/DarkLight_CoverCalibrator/blob/master/schematics/THT/arduino_schem.png?v_DATE" alt="Arduino Schematic" style="padding-bottom: 20px;"/>
 </span>
 
 ---
@@ -36,14 +40,13 @@ At its core, you need the Arduino schematic. From there, choose to add all or om
 - LM1084IT-ADJ voltage regulator set to 6V
 - Supplies high-torque servo(s)
 - Servo signal wire connected to digital pin defined in firmware
-- Ground shared between regulator and Arduino
 
 Supports:
 - Single or dual servo control
 - Adjustable angle ranges via firmware
 
 <span style="display: inline-flex; align-items: center;">
-    <img src="../DarkLight_CoverCalibrator/schematics/THT/dlc_full_servo_schem.png?v_DATE" alt="Servo Schematic" style="padding-bottom: 20px;"/>
+    <img src="https://github.com/iwannabswiss/DarkLight_CoverCalibrator/blob/master/schematics/THT/dlc_full_servo_schem.png?v_DATE" alt="Servo Schematic" style="padding-bottom: 20px;"/>
 </span>
 
 ---
@@ -56,7 +59,7 @@ Supports:
 - Brightness controlled via analogWrite on assigned PWM pin
 
 <span style="display: inline-flex; align-items: center;">
-    <img src="../DarkLight_CoverCalibrator/schematics/THT/light_schem.png?v_DATE" alt="Light Schematic" style="padding-bottom: 20px;"/>
+    <img src="https://github.com/iwannabswiss/DarkLight_CoverCalibrator/blob/master/schematics/THT/light_schem.png?v_DATE" alt="Light Schematic" style="padding-bottom: 20px;"/>
 </span>
 
 ---
@@ -64,12 +67,12 @@ Supports:
 ## 4️⃣ Heater Circuit
 
 - Supports up to two heater channels
-- Each heater controlled via MOSFET or NPN transistor switch
+- Each heater controlled via MOSFET
 - Current limiting and heat-safe design recommended
 - Environmental sensor (BME280 or DHT22) interfaces with Arduino
 
 <span style="display: inline-flex; align-items: center;">
-    <img src="../DarkLight_CoverCalibrator/schematics/THT/dlc_full_heater_schem.png?v_DATE" alt="Heater Schematic" style="padding-bottom: 20px;"/>
+    <img src="https://github.com/iwannabswiss/DarkLight_CoverCalibrator/blob/master/schematics/THT/dlc_full_heater_schem.png?v_DATE" alt="Heater Schematic" style="padding-bottom: 20px;"/>
 </span>
 
 ---
@@ -83,8 +86,8 @@ Supports:
 - Firmware provides debounced toggle, dimming, and halt functionality
 
 <span style="display: inline-flex; align-items: center;">
-    <img src="../DarkLight_CoverCalibrator/schematics/THT/manual_light_btn_schem.png?v_DATE" alt="Pulse Width Modulation" style="padding-bottom: 20px;"/>
-    <img src="../DarkLight_CoverCalibrator/schematics/THT/manual_servo_btn_schem.png?v_DATE" alt="Pulse Width Modulation" style="padding-bottom: 20px;"/>
+    <img src="https://github.com/iwannabswiss/DarkLight_CoverCalibrator/blob/master/schematics/THT/manual_light_btn_schem.png?v_DATE" alt="Pulse Width Modulation" style="padding-bottom: 20px;"/>
+    <img src="https://github.com/iwannabswiss/DarkLight_CoverCalibrator/blob/master/schematics/THT/manual_servo_btn_schem.png?v_DATE" alt="Pulse Width Modulation" style="padding-bottom: 20px;"/>
 </span>
 
 ---
