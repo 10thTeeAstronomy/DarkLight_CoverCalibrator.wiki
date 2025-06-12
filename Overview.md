@@ -5,6 +5,7 @@ The **DarkLight Cover/Calibrator (DLC)** is a DIY project to build a motorized t
 - **Light Panel Only** – Wall-mounted calibration panel (no servo)  
 - **Servo(s) Cover Only** – Flip cover for sky flats and darks  
 - **Flip-Flat Combo** – Integrated servo and light panel system
+- **+ Dew Heaters**: Two-channel dew heating
 
 The DLC is compatible with both **ASCOM** and **INDI** platforms, enabling seamless automation through:
 
@@ -22,5 +23,11 @@ Optional **dew heating** reduces the need for additional equipment and cabling.
 - Basic electronics (soldering, reading schematics)
 - Arduino programming
 - Familiarity with 3D printing and STL file handling
+
+---
+
+<div align="center">
+  <b>Previous:</b> <a href="Home">Home</a> | <b>Next:</b> <a href="Building-the-DLC">Building the DLC</a>
+</div>
 
 ---
