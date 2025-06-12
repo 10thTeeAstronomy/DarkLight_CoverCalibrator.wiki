@@ -27,7 +27,7 @@ Optional **dew heating** reduces the need for additional equipment and cabling.
 ---
 
 <div align="center">
-  <b>Previous:</b> <a href="Home">Home</a> | <b>Next:</b> <a href="Building-the-DLC">Building the DLC</a>
+  <b>Previous:</b> <a href="Home">Home</a> | <b>Next:</b> <a href="Building_the_DLC">Building the DLC</a>
 </div>
 
 ---
