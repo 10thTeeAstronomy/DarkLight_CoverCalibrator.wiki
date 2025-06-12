@@ -17,7 +17,7 @@ The system is composed of 5 primary schematic sections:
 At its core, you need the Arduino schematic. From there, choose to add all or omit any components you do not need.
 
 <span style="display: inline-flex; align-items: center;">
-    <img src="https://github.com/iwannabswiss/DarkLight_CoverCalibrator/blob/master/schematics/THT/dlc_full_schem.png?v_DATE" alt="Arduino Schematic" style="padding-bottom: 20px;"/>
+    <img src="../../DarkLight_CoverCalibrator/blob/master/schematics/THT/dlc_full_schem.png?v_DATE" alt="Arduino Schematic" style="padding-bottom: 20px;"/>
 </span>
 
 ---
