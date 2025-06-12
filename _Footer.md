@@ -4,4 +4,4 @@ This project is released “as is” for personal, academic, or non-commercial u
 
 **License:** Creative Commons Attribution-NonCommercial  
 Commercial use is prohibited without written permission.  
-  For full details, [view the LICENSE](../../blob/master/LICENSE.md). _(opens in new tab)_
+  For full details, [view the LICENSE](../../DarkLight_CoverCalibrator/blob/master/LICENSE.md). _(opens in new tab)_
