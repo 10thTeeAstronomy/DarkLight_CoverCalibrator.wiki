@@ -56,7 +56,7 @@ The Arduino Nano is designed to reset the board and temporarily activate the boo
 
 The design is intended for 270-degree servos, enabling greater cover opening. Most importantly, when selecting a servo, purchase a version with metal gears for long-term reliability. Also, verify two critical factors in the datasheet or specifications that must be considered during purchase. Ensure the operating voltage includes 6 volts, as this design requires it. Many servos operate between 4.8 and 7.5 volts, but ensure the servo can operate at 6 volts. Verify the pulse width range, as you will need to input these values into the firmware. Incorrect values can lead to the cover not opening or closing correctly. There is also a risk of permanent damage due to overheating, which can cause premature wear and tear on your servo.
 
-### Pulse Width Range
+### Pulse Width Range <a name="pwm_range"></a>
 
 <figure>
     <img src="./images/pulse_width_modulation.png?v_DATE" alt="PWM Visualization" />
