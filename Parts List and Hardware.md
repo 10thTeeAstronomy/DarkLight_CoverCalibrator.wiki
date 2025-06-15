@@ -138,7 +138,7 @@ The instructions and recommended settings, provided by Nial, are available in th
 
 ---
 
-<div style="text-align: center;">
+<div align="center">
 
 [Back to Top](#top)
 

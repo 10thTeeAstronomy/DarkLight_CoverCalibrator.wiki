@@ -93,7 +93,7 @@ It’s also important to note that the dlcServo library was altered by setting t
 
 ---
 
-<div style="text-align: center;">
+<div align="center">
 
 [Back to Top](#top)
 

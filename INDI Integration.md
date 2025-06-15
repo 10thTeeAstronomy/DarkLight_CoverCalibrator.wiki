@@ -37,7 +37,7 @@ This tab allows you to configure various settings and preferences for your setup
 
 ---
 
-<div style="text-align: center;">
+<div align="center">
 
 [Back to Top](#top)
 

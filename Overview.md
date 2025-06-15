@@ -27,7 +27,7 @@ Optional **dew heating** reduces the need for additional equipment and cabling.
 
 ---
 
-<div style="text-align: center;">
+<div align="center">
 
 [Back to Top](#top)
 

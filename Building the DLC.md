@@ -60,7 +60,6 @@ The design is intended for 270-degree servos, enabling greater cover opening. Mo
 
 <figure>
     <img src="./images/pulse_width_modulation.png?v_DATE" alt="PWM Visualization" />
-    <figcaption>Pulse Width Modulation Visualization</figcaption>
 </figure>
 
 Figure 1 illustrates the pulse width range of a servo motor, which refers to the range of pulse widths it accepts to determine its position. Servos use pulse-width modulation (PWM) to control their position. The duration of the PWM signal's pulse, measured in microseconds (μs), determines the servo's output shaft position. These values can vary between servo manufacturers, especially between 180-degree and 270-degree servos.  
@@ -116,7 +115,7 @@ Refer to the [[Manual Operation]] section for detailed behavior.
 
 ---
 
-<div style="text-align: center;">
+<div align="center">
 
 [Back to Top](#top)
 

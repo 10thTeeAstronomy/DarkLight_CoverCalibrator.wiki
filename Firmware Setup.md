@@ -75,7 +75,6 @@ The DLC offers a total of eight (8) options for controlling the movment style be
 
 <figure>
     <img src="./images/easing_options.JPG?v_DATE" alt="Easing Options Visualization"/>
-    <figcaption>https://easings.net</figcaption>
 </figure>
 
 -	**Circ:** An easing function based on a circular curve, similar to EaseInOutSine, but following the arc of a circle. It starts slowly, accelerates through the middle, and then decelerates towards the end.
@@ -150,7 +149,7 @@ After adjusting the variables to your preferences, upload the code to your Ardui
 
 ---
 
-<div style="text-align: center;">
+<div align="center">
 
 [Back to Top](#top)
 

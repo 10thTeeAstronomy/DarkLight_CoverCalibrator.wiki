@@ -45,7 +45,7 @@ Lastly, plug the EL Panel into the transformer and route the cable through the s
 
 ---
 
-<div style="text-align: center;">
+<div align="center">
 
 [Back to Top](#top)
 

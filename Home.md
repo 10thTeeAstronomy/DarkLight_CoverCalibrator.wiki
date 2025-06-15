@@ -59,7 +59,7 @@ To support continued development and maintenance of the DLC project:
 
 ---
 
-<div style="text-align: center;">
+<div align="center">
 
 [Back to Top](#top)
 

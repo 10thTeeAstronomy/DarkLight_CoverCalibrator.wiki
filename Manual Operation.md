@@ -23,7 +23,7 @@ While the primary goal of the DLC is to provide automation and hands-off control
 
 ---
 
-<div style="text-align: center;">
+<div align="center">
 
 [Back to Top](#top)
 

@@ -31,7 +31,7 @@ This is up to the automation software you are using.
 
 ---
 
-<div style="text-align: center;">
+<div align="center">
 
 [Back to Top](#top)
 

@@ -61,7 +61,7 @@ The **[Broadband]** and **[Narrowband]** buttons, when pushed, will move the bri
 
 ---
 
-<div style="text-align: center;">
+<div align="center">
 
 [Back to Top](#top)
 

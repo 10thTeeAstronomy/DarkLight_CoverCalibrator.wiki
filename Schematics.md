@@ -19,7 +19,6 @@ At its core, you need the Arduino schematic. From there, choose to add all or om
 
 <figure>
     <img src="https://github.com/iwannabswiss/DarkLight_CoverCalibrator/blob/master/schematics/THT/dlc_full_schem.png?v_DATE" alt="Image of the full DarkLight Cover/Calibrator Schematic"/>
-    <figcaption>DarkLight Cover/Calibrator Full Schematic Build</figcaption>
 </figure>
 
 ---
@@ -33,7 +32,6 @@ At its core, you need the Arduino schematic. From there, choose to add all or om
 
 <figure>
     <img src="https://github.com/iwannabswiss/DarkLight_CoverCalibrator/blob/master/schematics/THT/arduino_schem.png?v_DATE" alt="Image of the Arduino Schematic"/>
-    <figcaption>Arduino Schematic</figcaption>
 </figure>
 
 ---
@@ -50,7 +48,6 @@ Supports:
 
 <figure>
     <img src="https://github.com/iwannabswiss/DarkLight_CoverCalibrator/blob/master/schematics/THT/dlc_full_servo_schem.png?v_DATE" alt="Image of the Servo Schematic"/>
-    <figcaption>Servo Schematic</figcaption>
 </figure>
 
 ---
@@ -64,7 +61,6 @@ Supports:
 
 <figure>
     <img src="https://github.com/iwannabswiss/DarkLight_CoverCalibrator/blob/master/schematics/THT/light_schem.png?v_DATE" alt="Image of the Light Schematic"/>
-    <figcaption>Light Schematic</figcaption>
 </figure>
 
 ---
@@ -78,7 +74,6 @@ Supports:
 
 <figure>
     <img src="https://github.com/iwannabswiss/DarkLight_CoverCalibrator/blob/master/schematics/THT/dlc_full_heater_schem.png?v_DATE" alt="Image of the Heater Schematic"/>
-    <figcaption>Heater Schematic</figcaption>
 </figure>
 
 ---
@@ -93,12 +88,10 @@ Supports:
 
 <figure>
     <img src="https://github.com/iwannabswiss/DarkLight_CoverCalibrator/blob/master/schematics/THT/manual_light_btn_schem.png?v_DATE" alt="Image of the Light Button Schematic"/>
-    <figcaption>Light Button Schematic</figcaption>
 </figure>
 
 <figure>
     <img src="https://github.com/iwannabswiss/DarkLight_CoverCalibrator/blob/master/schematics/THT/manual_servo_btn_schem.png?v_DATE" alt="Image of the Servo Button Schematic"/>
-    <figcaption>Servo Button Schematic</figcaption>
 </figure>
 
 <span style="display: inline-flex; align-items: center;">
@@ -108,7 +101,7 @@ Supports:
 
 ---
 
-<div style="text-align: center;">
+<div align="center">
 
 [Back to Top](#top)
 
