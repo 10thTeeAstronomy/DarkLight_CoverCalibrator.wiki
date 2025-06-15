@@ -10,7 +10,7 @@ The DLC Windows application allows control of the servo, light panel, and heater
 ## DarkLight Initial Setup Menu
 
 <figure>
-    <img src="./images/ascom/dlc_setup_menu.png?v_DATE" alt="DLC Initial Setup Menu View"/>
+    <img src="./images/ascom/dlc_setup_menu.PNG?v_DATE" alt="DLC Initial Setup Menu View"/>
 </figure>
 
 <span style="display: inline-flex; align-items: center;">
@@ -30,7 +30,7 @@ To begin, click **[Choose]** to open the DarkLight Setup menu and select the Dar
 ## Cover Control
 
 <figure>
-    <img src="./images/ascom/dlc_cover_control.jpg?v_DATE" alt="DLC Cover Control View"/>
+    <img src="./images/ascom/dlc_cover_control.JPG?v_DATE" alt="DLC Cover Control View"/>
 </figure>
 
 If `COVER_INSTALLED` is commented out in the firmware, when you initially connect to the microcontroller, the  `----- Cover Control -----` section will be removed and not visible.  If you would like to use this feature you must uncomment and reupload the firmware.  
@@ -40,7 +40,7 @@ Within the Cover Control section, depending on the panel's position, which is re
 ## Heater Control
 
 <figure>
-    <img src="./images/ascom/dlc_heater_control.png?v_DATE" alt="DLC Heater Control View"/>
+    <img src="./images/ascom/dlc_heater_control.PNG?v_DATE" alt="DLC Heater Control View"/>
 </figure>
 
 If `HEATER_INSTALLED` is commented out in the firmware, when you initially connect to the microcontroller, the  `----- Heater Control -----` section should not be visible.  Otherwise, if you would like to use this feature you must uncomment and reupload the firmware.  
@@ -50,7 +50,7 @@ If `HEATER_INSTALLED` is commented out in the firmware, when you initially conne
 ## Light Control
 
 <figure>
-    <img src="./images/ascom/dlc_light_control.jpg?v_DATE" alt="DLC Light Control View"/>
+    <img src="./images/ascom/dlc_light_control.JPG?v_DATE" alt="DLC Light Control View"/>
 </figure>
 
 If `LIGHT_INSTALLED` is commented out in the firmware, when you initially connect to the microcontroller, the  `----- Lighting Control -----` section will be removed and not visible.  If you would like to use this feature you must uncomment and reupload the firmware.  
