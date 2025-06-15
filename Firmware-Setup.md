@@ -74,7 +74,7 @@ The DLC supports multiple servo and can be built using the same power and signal
 The DLC offers a total of eight (8) options for controlling the movment style between opening and closing of the cover. In addition a linear option, which moves the servo in even increments based on the ‘timeToMoveCover’ variable, you can now choose from several easing functions: Circular, Cubic, Exponential, Quadratic, Quartic, Quintic, and Sine. These easing functions provide a gradual start and finish by easing in and out.
 
 <figure>
-    <img src="./images/easing_options.JPG?v_DATE" alt="Easing Options Visualization"/>
+    <img src="./images/easing_options.jpg?v_DATE" alt="Easing Options Visualization"/>
 </figure>
 
 -	**Circ:** An easing function based on a circular curve, similar to EaseInOutSine, but following the arc of a circle. It starts slowly, accelerates through the middle, and then decelerates towards the end.
