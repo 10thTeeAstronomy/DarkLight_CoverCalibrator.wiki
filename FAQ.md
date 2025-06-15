@@ -51,13 +51,13 @@ A new issue that has come up is the CH34# driver.  It has been reported to make 
 
 ### Q:	Why is my panel not fully opening or closing? ###
 
-A:	Not all servos are created equally, which means some manufactures have different pulse width ranges than others which will require you to fine-tune what the actual values are. Refer to the FIRMWARE section for where to update the values and refer to the [Pulse Width Range](#pwm_range) in the SERVO section of [[Building the DLC]] for more detail about pulse width ranges.
+A:	Not all servos are created equally, which means some manufactures have different pulse width ranges than others which will require you to fine-tune what the actual values are. Refer to the FIRMWARE section for where to update the values and refer to the section Pulse Width Range under Servo in [[Building the DLC]] for more detail about pulse width ranges.
 
 ---
 
 ### Q:	Why does my servo appear to be twitching or making a grinding/growling sound? ###
 
-**A:**	This may be caused by having the incorrect min and max pulse widths in the firmware.  You will need to refer to your manufactures datasheet or specifications for the correct values.  Refer to [Cover Configuration](#cover_configuration) section in the [[Firmware Setup]] for where to update the values and refer to the [Pulse Width Range](#pwm_range) in the SERVO section of [[Building the DLC]] for more detail about pulse width ranges.
+**A:**	This may be caused by having the incorrect min and max pulse widths in the firmware.  You will need to refer to your manufactures datasheet or specifications for the correct values.  Refer to the Cover Configuration section in the [[Firmware Setup]] for where to update the values and refer to the section Pulse Width Range under Servo in [[Building the DLC]] for more detail about pulse width ranges.
 
 ---
 
