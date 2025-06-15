@@ -25,7 +25,7 @@ const unsigned int serialSpeed = 115200; //values are: (9600, 19200, 38400, 5760
 
 The Cover, Light, Serial, and Memory Saving features are enabled by default. To customize the firmware, enable or disable features by uncommenting or commenting out the corresponding lines of code. Enabled features will be included in the firmware during compilation. Commenting out unused features removes their code, resulting in optimized memory usage and faster compilation and processing.
 
-## ⚙️ Cover (Servo) Configuration
+## ⚙️ Cover (Servo) Configuration <a name="cover_configuration"></a>
 
 ```Arduino
 //----- (UA) (COVER) -----
