@@ -8,7 +8,7 @@ Under development
 ---
 
 <div align="center">
-  <b>Previous:</b> <a href="Windows_Application">Windows Application</a> | <b>Next:</b> <a href="INDI_Integration">INDI Integration</a>
+  <b>Previous:</b> <a href="Windows Application">Windows Application</a> | <b>Next:</b> <a href="INDI Integration">INDI Integration</a>
 </div>
 
 ---

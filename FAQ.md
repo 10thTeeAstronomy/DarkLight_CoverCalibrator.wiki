@@ -10,7 +10,7 @@ Under development
 ---
 
 <div align="center">
-  <b>Previous:</b> <a href="Manual_Operation">Manual Operation</a>
+  <b>Previous:</b> <a href="Manual Operation">Manual Operation</a>
 </div>
 
 ---

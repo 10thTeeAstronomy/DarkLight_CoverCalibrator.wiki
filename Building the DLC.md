@@ -110,12 +110,12 @@ Add one or two pushbuttons for:
 
 Buttons connect to the Nano's digital inputs with **internal pull-ups** enabled. A `debounceDelay` is included in firmware to reduce noise.
 
-Refer to the [Manual Operation](Manual-Operation) section for detailed behavior.
+Refer to the [Manual Operation](Manual Operation) section for detailed behavior.
 
 ---
 
 <div align="center">
-  <b>Previous:</b> <a href="Building_the_DLC">Building the DLC</a> | <b>Next:</b> <a href="Schematics">Schematics</a>
+  <b>Previous:</b> <a href="Overview">Overview</a> | <b>Next:</b> <a href="Schematics">Schematics</a>
 </div>
 
 ---

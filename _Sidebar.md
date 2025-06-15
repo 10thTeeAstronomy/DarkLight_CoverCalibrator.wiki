@@ -1,23 +1,23 @@
 # DarkLight Cover/Calibrator Wiki
 
 ## 📘 Getting Started
-- [[Home|Home]]
-- [[Overview|Overview]]
+- [[Home]]
+- [[Overview]]
 
 ## 🛠 Building the DLC
-- [[Building the DLC|Building_the_DLC]]
-- [[Schematics|Schematics]]
-- [[Parts List & Hardware|Parts_List_Hardware]]
-- [[Assembly Instructions|Assembly_Instructions]]
+- [[Building the DLC]]
+- [[Schematics]]
+- [[Parts List and Hardware]]
+- [[Assembly Instructions]]
 
 ## ⚙️ Firmware & Software
-- [[Firmware Setup|Firmware_Setup]]
-- [[Windows Application|Windows_Application]]
-- [[ASCOM Integration|ASCOM_Integration]]
-- [[INDI Integration|INDI_Integration]]
+- [[Firmware Setup]]
+- [[Windows Application]]
+- [[ASCOM Integration]]
+- [[INDI Integration]]
 
 ## 🧩 Features & Operation
-- [[Manual Operation|Manual_Operation]]
+- [[Manual Operation]]
 
 ## ❓ Support
 - [[FAQ|FAQ]]

@@ -8,7 +8,7 @@ Under development
 ---
 
 <div align="center">
-  <b>Previous:</b> <a href="INDI_Integration">INDI Integration</a> | <b>Next:</b> <a href="FAQ">FAQ</a>
+  <b>Previous:</b> <a href="INDI Integration">INDI Integration</a> | <b>Next:</b> <a href="FAQ">FAQ</a>
 </div>
 
 ---

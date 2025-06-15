@@ -8,7 +8,7 @@ Under development
 ---
 
 <div align="center">
-  <b>Previous:</b> <a href="ASCOM_Integration">ASCOM Integration</a> | <b>Next:</b> <a href="Manual_Operation">Manual Operation</a>
+  <b>Previous:</b> <a href="ASCOM Integration">ASCOM Integration</a> | <b>Next:</b> <a href="Manual Operation">Manual Operation</a>
 </div>
 
 ---

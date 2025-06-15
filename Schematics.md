@@ -93,7 +93,7 @@ Supports:
 ---
 
 <div align="center">
-  <b>Previous:</b> <a href="Building_the_DLC">Building the DLC</a> | <b>Next:</b> <a href="Parts_List_Hardware">Parts List & Hardware</a>
+  <b>Previous:</b> <a href="Building the DLC">Building the DLC</a> | <b>Next:</b> <a href="Parts List and Hardware">Parts List & Hardware</a>
 </div>
 
 ---
