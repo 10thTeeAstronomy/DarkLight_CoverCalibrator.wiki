@@ -1,4 +1,5 @@
 # Parts List and Hardware
+<a name="top"></a>
 
 This section provides a full list of electrical components, 3D parts, and harware required to build the DLC. Optional modules are marked accordingly.  
 Refer to the next section for assembly instructions.
@@ -74,6 +75,10 @@ Refer to the next section for assembly instructions.
 
 ## 🧱 3D Printed Parts
 
+> STL files are available on <a href="https://www.thingiverse.com/thing:4571029">Thingiverse</a> and <a href="https://www.printables.com/model/345900-ascom-darklight-covercalibrator">Printables</a>. Print in PETG or ABS if possible.  
+All files for the FSQ-106 and ED102 are designed to print on beds up to 200 mm.   
+
+
 ### FSQ-106
 | Part Name               | Description                         |
 |-------------------------|-------------------------------------|
@@ -99,8 +104,11 @@ Refer to the next section for assembly instructions.
 | EL Back Panel w/o notch | universal_back_panel.stl            |
 | Servo Mounts            | universal_servo_mounts.stl          |
 
-> STL files are available on <a href="https://www.thingiverse.com/thing:4571029">Thingiverse</a> and <a href="https://www.printables.com/model/345900-ascom-darklight-covercalibrator">Printables</a>.  
-Print in PETG or ABS if possible.
+### RC12
+
+The instructions and recommended settings, provided by Nial, are available in the PDF with his .stl parts.
+
+---
 
 ### Printer Settings
 - All Parts:
@@ -129,6 +137,12 @@ Print in PETG or ABS if possible.
 | 2       | 2-56 Hex Nuts                         | Mount Transformer          |
 
 ---
+
+<div style="text-align: center;">
+
+[Back to Top](#top)
+
+</div>
 
 <div align="center">
   <b>Previous:</b> <a href="Schematics">Schematics</a> | <b>Next:</b> <a href="Assembly Instructions">Assembly Instructions</a>

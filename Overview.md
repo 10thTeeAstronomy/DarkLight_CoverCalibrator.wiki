@@ -1,4 +1,5 @@
 # Overview
+<a name="top"></a>
 
 The **DarkLight Cover/Calibrator (DLC)** is a DIY project to build a motorized telescope cover, flat panel, or a combined flip-flat system. Designed for versatility and modularity, the DLC supports a variety of setups:
 
@@ -25,6 +26,12 @@ Optional **dew heating** reduces the need for additional equipment and cabling.
 - Familiarity with 3D printing and STL file handling
 
 ---
+
+<div style="text-align: center;">
+
+[Back to Top](#top)
+
+</div>
 
 <div align="center">
   <b>Previous:</b> <a href="Home">Home</a> | <b>Next:</b> <a href="Building the DLC">Building the DLC</a>

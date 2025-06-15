@@ -1,4 +1,5 @@
 # Building the DarkLight Cover/Calibrator (DLC)
+<a name="top"></a>
 
 This page walks you through hardware, electronics, and microcontroller options for building your own DLC system.
 
@@ -57,9 +58,10 @@ The design is intended for 270-degree servos, enabling greater cover opening. Mo
 
 ### Pulse Width Range
 
-<span style="display: inline-flex; align-items: center;">
-    <img src="./images/pulse_width_modulation.png?v_DATE" alt="Pulse Width Modulation" style="padding-bottom: 20px;"/><p>Figure 1</p>
-</span>
+<figure>
+    <img src="./images/pulse_width_modulation.png?v_DATE" alt="PWM Visualization" />
+    <figcaption>Pulse Width Modulation Visualization</figcaption>
+</figure>
 
 Figure 1 illustrates the pulse width range of a servo motor, which refers to the range of pulse widths it accepts to determine its position. Servos use pulse-width modulation (PWM) to control their position. The duration of the PWM signal's pulse, measured in microseconds (μs), determines the servo's output shaft position. These values can vary between servo manufacturers, especially between 180-degree and 270-degree servos.  
   
@@ -87,8 +89,8 @@ The DLC can automatically manage up to two dew heaters, expanding functionality 
 
 ### Selecting an environmental sensor
 
-- **BME280 (5V version)** or **DHT22** are supported.
-- Do **NOT** use BMP280 — it lacks a humidity sensor.
+- <b>BME280 <u>(5V version)</u></b> or **DHT22** are supported.
+- Do <b><u>NOT</u></b> use BMP280 — it lacks a humidity sensor.
 
 
 | Feature               | BME280         | DHT22            |
@@ -99,8 +101,8 @@ The DLC can automatically manage up to two dew heaters, expanding functionality 
 | Range                 | -40–85°C, 0–100% | -40–80°C, 0–100% |
 | Interface             | I²C/SPI        | Single-wire      |
 
-- DHT22: Slightly Better humidity accuracy at the cost of slower responses and update rate.
-- BME280: Offers faster sampling rates, better stability, and support for both I²C and SPI communication.
+- **DHT22:** Slightly Better humidity accuracy at the cost of slower responses and update rate.
+- **BME280:** Offers faster sampling rates, better stability, and support for both I²C and SPI communication.
 
 ## Manual Mode (Optional Buttons)
 
@@ -108,11 +110,17 @@ Add one or two pushbuttons for:
 - **Cover**: toggles open/close, halts, resumes, reverses
 - **Light**: toggles power, adjusts brightness up/down
 
-Buttons connect to the Nano's digital inputs with **internal pull-ups** enabled. A `debounceDelay` is included in firmware to reduce noise.
+Buttons connect to the Nano's digital inputs with internal pull-ups enabled. A `debounceDelay` is included in firmware to reduce noise.
 
-Refer to the [Manual Operation](Manual Operation) section for detailed behavior.
+Refer to the [[Manual Operation]] section for detailed behavior.
 
 ---
+
+<div style="text-align: center;">
+
+[Back to Top](#top)
+
+</div>
 
 <div align="center">
   <b>Previous:</b> <a href="Overview">Overview</a> | <b>Next:</b> <a href="Schematics">Schematics</a>
