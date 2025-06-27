@@ -22,7 +22,7 @@
 ## ❓ Support
 - [[FAQ|FAQ]]
 
-## Version History
+## 📜 Version History
 - [[Firmware-Version-History]]
 - [[ASCOM-Version-History]]
 - [[INDI-Version-History]]
