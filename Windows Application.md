@@ -18,7 +18,7 @@ The DLC Windows application allows control of the servo, light panel, and heater
 </span>
 
 To begin, click **[Choose]** to open the DarkLight Setup menu and select the DarkLight Cover/Calibrator.  Select **[Properties]**, then from the Setup menu, you must at least select the correct COM port associated with Arduino Nano and click **[OK]**.  Other options to adjust are Baud Rate, Trace ON, Delay Start, Stabilize Light, Auto ON, Disable Light, Auto Heat, and Heat On at Close. 
--	**Baud Rate:** Set the serial baud rate.  The default value is 115200, but make sure to set the same value if you adjust it in the firmware.
+-	**Baud Rate:** Set the serial baud rate.  The default value is 115200, but ensure to set the same value if you adjust it in the firmware.
 -	**Trace ON:** When enabled, a debugging log of the driver is created.
 -	**Delay Start:** Delays the initial microcontroller connection by 2 to 10 seconds.
 -	**Stabilize Light:** Adds a 2 to 10 second delay after light activation or brightness change before reporting the light as stable.
@@ -27,7 +27,7 @@ To begin, click **[Choose]** to open the DarkLight Setup menu and select the Dar
 -	**Auto Heat (always ON):** Enables continuous heating as needed.
 -	**Heat ON at CLOSE:** Enables heater activation when the cover closes, for the duration defined by 'heaterShutoff' in the firmware (default: one hour).
 
-## Cover Control
+## 🛡️ Cover Control
 
 <figure>
     <img src="./images/ascom/dlc_cover_control.JPG?v_DATE" alt="DLC Cover Control View"/>
@@ -37,7 +37,7 @@ If `COVER_INSTALLED` is commented out in the firmware, when you initially connec
 
 Within the Cover Control section, depending on the panel's position, which is reported under Panel, the button will display **[Open]** or **[Close]**. When pushed, the cover will move to either location. The **[Halt]** button can be pressed to stop the Servo's movement immediately, but due to its quick speed, it’s likely the panel will have already finished moving to the other position.  Also, if the light is on when you activate the button to open, the light will automatically be shut off.  However, the light will not automatically be turned back on when the panel is closed unless you checked the Auto ON feature in the Setup Menu.
 
-## Heater Control
+## 🔥 Heater Control
 
 <figure>
     <img src="./images/ascom/dlc_heater_control.PNG?v_DATE" alt="DLC Heater Control View"/>
@@ -47,7 +47,7 @@ If `HEATER_INSTALLED` is commented out in the firmware, when you initially conne
 
 > ⚠️ **NOTE:** If at any point, a sensor is not detected, the system will immedialtey deactivate any heating and will report as a “Unknown” state while attempting to recover.  However, after a certain amount of time, if unable to recover and read the sensor(s), the system reports “Error” and at that point, the heater will remain turned off and become inoperable until you resolve the connection or equipment failure.
 
-## Light Control
+## 💡 Light Control
 
 <figure>
     <img src="./images/ascom/dlc_light_control.JPG?v_DATE" alt="DLC Light Control View"/>

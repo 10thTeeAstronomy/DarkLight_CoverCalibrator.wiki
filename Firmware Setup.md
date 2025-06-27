@@ -7,7 +7,7 @@ This section covers the 10 user-adjustable sections, identified by the (UA) pref
 
 ## Required Libraries
 
-Depending on the features selected for your DLC, several additional libraries may be required to successfully compile and upload the firmware. Place the library folders in your designated Arduino libraries folder, typically located at `C:\Users\{username}\Documents\Arduino\libraries\`.
+Depending on the features selected for your DLC, several libraries may be required to successfully compile and upload the firmware. Place the library folders in your designated Arduino libraries folder, typically located at `C:\Users\{username}\Documents\Arduino\libraries\`.
 
 ## Enabling Options
 
@@ -133,7 +133,7 @@ As mentioned previously under Environment Sensor Choices, there are two options 
 
 > ⚠️ **NOTE:** If at any point, a sensor is not detected, the system will immedialtey deactivate any heating and will report as a “Unknown” state while attempting to recover.  However, after a certain amount of time, if unable to recover and read the sensor(s), the system reports “Error” and at that point, the heater will remain turned off and become inoperable until you resolve the connection or equipment failure.
 
-## Manual Mode Configuration
+## 🎛️ Manual Mode Configuration
 
 ```Arduino
 //----- (UA) (BUTTONS) -----
@@ -143,9 +143,16 @@ unsigned long debounceDelay = 150; //(ms) debounce time for the buttons *may nee
 No configuration should be nessessary, however smalls tweaks depending on the button may be required.  
 A debounce delay has been added to prevent unintended multiple detections of a single button press. While no adjustments should be necessary, variations in button quality and electrical noise may require fine-tuning this delay when using physical buttons to control the servo and/or light panel.
 
-## Compiling
+## ⬆️ Uploading the Firmware
 
-After adjusting the variables to your preferences, upload the code to your Arduino. Remember, if you set a different serial baud rate, you must also set the same baud rate in the DarkLight Setup menu or in INDI to communicate with the controller.
+After you’ve configured everything:
+
+1. Click the ✅ **Verify** button to compile the sketch.
+2. Click the → **Upload** button to flash it to your board.
+3. Open the **Serial Monitor** (set to 115200 baud) and type `<V>` and press enter to confirm the firmware is running.
+4. You should receive a response of `<version #>`.
+
+🧪 *Troubleshooting Tip:* If nothing appears in the Serial Monitor, recheck the serial baud rate.  Also, don't forget to set the same baud rate in the DarkLight Setup menu or in INDI to communicate with the controller.
 
 ---
 

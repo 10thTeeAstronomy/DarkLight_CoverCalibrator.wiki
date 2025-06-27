@@ -16,7 +16,7 @@ The ASCOM driver passes Conformance testing and implements all features, provide
 </figure>
 
 To begin, click **[Choose]** to open the DarkLight Setup menu and select the DarkLight Cover/Calibrator.  Select **[Properties]**, then from the Setup menu, you must at least select the correct COM port associated with Arduino Nano and click **[OK]**.  Other options to adjust are Baud Rate, Trace ON, Delay Start, Stabilize Light, Auto ON, Disable Light, Auto Heat, and Heat On at Close. 
--	**Baud Rate:** Set the serial baud rate.  The default value is 115200, but make sure to set the same value if you adjust it in the firmware.
+-	**Baud Rate:** Set the serial baud rate.  The default value is 115200, but ensure to set the same value if you adjust it in the firmware.
 -	**Trace ON:** When enabled, a debugging log of the driver is created.
 -	**Delay Start:** Delays the initial microcontroller connection by 2 to 10 seconds.
 -	**Stabilize Light:** Adds a 2 to 10 second delay after light activation or brightness change before reporting the light as stable.

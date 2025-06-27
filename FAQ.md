@@ -29,11 +29,11 @@ If any of these questions don't solve your problem or you have more questions, p
 
 **A:**	This is a multi-faceted question.  There are a few different things that could causing a problem, either an incorrect power supply, wrong baud rate, or microprocessor driver.
 
-The first thing to check would be the power supply to make sure it is working, and make sure the polarity is correct.  Remember, we incorporated a diode to prevent reverse polarity from destroying our equipment.  If that all checks out OK, the next thing to check would be the USB cable and baud rate.  If you changed the baud rate in the Arduino firmware, select the corresponding value in the ASCOM setup menu or INDI Options tab.  
+The first thing to check would be the power supply to ensure it is working, and ensure the polarity is correct.  Remember, we incorporated a diode to prevent reverse polarity from destroying our equipment.  If that all checks out OK, the next thing to check would be the USB cable and baud rate.  If you changed the baud rate in the Arduino firmware, select the corresponding value in the ASCOM setup menu or INDI Options tab.  
 
 Another possibility may be caused by a delay in the Arduino setup during the attempt to connect.  Try adjusting the Delay Start value in the DarkLight Setup Menu to a higher value, up to 10 seconds. This can be avoided by adding the prevent bootloader jumper on the reset pins.  Refer to the schematic for adding to your design, and don’t forget to set the jumper properly.  
 
-A new issue that has come up is the CH34# driver.  It has been reported to make sure you are using 3.5 with Windows 11.
+A new issue that has come up is the CH34# driver.  It has been reported to ensure you are using 3.5 with Windows 11.
 
 ---
 
