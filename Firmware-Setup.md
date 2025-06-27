@@ -163,7 +163,7 @@ After you’ve configured everything:
 </div>
 
 <div align="center">
-  <b>Previous:</b> <a href="Assembly Instructions">Assembly Instructions</a> | <b>Next:</b> <a href="Windows Application">Windows Application</a>
+  <b>Previous:</b> <a href="Assembly-Instructions">Assembly Instructions</a> | <b>Next:</b> <a href="Windows-Application">Windows Application</a>
 </div>
 
 ---

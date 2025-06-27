@@ -68,7 +68,7 @@ The **[Broadband]** and **[Narrowband]** buttons, when pushed, will move the bri
 </div>
 
 <div align="center">
-  <b>Previous:</b> <a href="Firmware Setup">Firmware Setup</a> | <b>Next:</b> <a href="ASCOM Integration">ASCOM Integration</a>
+  <b>Previous:</b> <a href="Firmware-Setup">Firmware Setup</a> | <b>Next:</b> <a href="ASCOM-Integration">ASCOM Integration</a>
 </div>
 
 ---

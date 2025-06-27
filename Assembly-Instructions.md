@@ -59,7 +59,7 @@ Lastly, plug the EL Panel into the transformer and route the cable through the s
 </div>
 
 <div align="center">
-  <b>Previous:</b> <a href="Parts List and Hardware">Parts List and Hardware</a> | <b>Next:</b> <a href="Firmware Setup">Firmware Setup</a>
+  <b>Previous:</b> <a href="Parts-List-and-Hardware">Parts List and Hardware</a> | <b>Next:</b> <a href="Firmware-Setup">Firmware Setup</a>
 </div>
 
 ---

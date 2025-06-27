@@ -100,7 +100,7 @@ It’s also important to note that the dlcServo library was altered by setting t
 </div>
 
 <div align="center">
-  <b>Previous:</b> <a href="Manual Operation">Manual Operation</a>
+  <b>Previous:</b> <a href="Manual-Operation">Manual Operation</a> | <b>Next:</b> <a href="Firmware-Version-History">Firmware Version History</a>
 </div>
 
 ---

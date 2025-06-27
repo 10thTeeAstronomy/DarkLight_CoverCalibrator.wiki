@@ -145,7 +145,7 @@ The instructions and recommended settings, provided by Nial, are available in th
 </div>
 
 <div align="center">
-  <b>Previous:</b> <a href="Schematics">Schematics</a> | <b>Next:</b> <a href="Assembly Instructions">Assembly Instructions</a>
+  <b>Previous:</b> <a href="Schematics">Schematics</a> | <b>Next:</b> <a href="Assembly-Instructions">Assembly Instructions</a>
 </div>
 
 ---

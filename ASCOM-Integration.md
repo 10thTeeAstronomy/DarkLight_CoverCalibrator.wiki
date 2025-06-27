@@ -5,7 +5,7 @@ This section provides the instructions how to setup ASCOM options.
 
 ---
 
-The ASCOM driver passes Conformance testing and implements all features, provided your automation program supports the iCoverCalibrator driver and you’re using at least ASCOM v6.5.
+The ASCOM driver passes Conformance testing and implements all features, provided your automation program supports the iCoverCalibrator driver and you’re using at least ASCOM v6.5 or newer.
 
 > ⚠️ **NOTE:** Not all features may work.  This will depend on the program you're using.  If a feature is not support and you would like to have it include.  Please ask the developer of you automation program to research or reach out for assistance implementing.
 
@@ -38,7 +38,7 @@ This is up to the automation software you are using.
 </div>
 
 <div align="center">
-  <b>Previous:</b> <a href="Windows Application">Windows Application</a> | <b>Next:</b> <a href="INDI Integration">INDI Integration</a>
+  <b>Previous:</b> <a href="Windows-Application">Windows Application</a> | <b>Next:</b> <a href="INDI-Integration">INDI Integration</a>
 </div>
 
 ---

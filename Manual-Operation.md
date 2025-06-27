@@ -30,7 +30,7 @@ While the primary goal of the DLC is to provide automation and hands-off control
 </div>
 
 <div align="center">
-  <b>Previous:</b> <a href="INDI Integration">INDI Integration</a> | <b>Next:</b> <a href="FAQ">FAQ</a>
+  <b>Previous:</b> <a href="INDI-Integration">INDI Integration</a> | <b>Next:</b> <a href="FAQ">FAQ</a>
 </div>
 
 ---

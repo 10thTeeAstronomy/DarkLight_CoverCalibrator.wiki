@@ -31,16 +31,19 @@ Welcome to the **DarkLight Cover/Calibrator** wiki. This wiki serves as the comp
 ## 📘 Table of Contents
 
 - [[Overview]]
-- [[Building the DLC]]
+- [[Building-the-DLC]]
 - [[Schematics]]
-- [[Parts List and Hardware]]
-- [[Assembly Instructions]]
-- [[Firmware Setup]]
-- [[Windows Application]]
-- [[ASCOM Integration]]
-- [[INDI Integration]]
-- [[Manual Operation]]
+- [[Parts-List-and-Hardware]]
+- [[Assembly-Instructions]]
+- [[Firmware-Setup]]
+- [[Windows-Application]]
+- [[ASCOM-Integration]]
+- [[INDI-Integration]]
+- [[Manual-Operation]]
 - [[FAQ]]
+- [[Firmware-Version-History]]
+- [[ASCOM-Version-History]]
+- [[INDI-Version-History]]
 
 ---
 
