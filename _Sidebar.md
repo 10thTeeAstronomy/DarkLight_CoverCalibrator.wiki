@@ -10,17 +10,17 @@
 - [[Parts-List-and-Hardware]]
 - [[Assembly-Instructions]]
 
-## ⚙️ Firmware & Software
+## ⚙️ Firmware
 - [[Firmware-Setup]]
-- [[Windows-Application]]
-- [[ASCOM-Integration]]
-- [[INDI-Integration]]
 
-## 🧩 Features & Operation
+## 🧩 Operation
+- [[ASCOM-Integration]]
+- [[Windows-Application]]
+- [[INDI-Integration]]
 - [[Manual-Operation]]
 
 ## ❓ Support
-- [[FAQ|FAQ]]
+- [[FAQ]]
 
 ## 🔖 Version History
 - [[Firmware-Version-History]]

@@ -44,7 +44,7 @@ This tab allows you to configure various settings and preferences for your setup
 </div>
 
 <div align="center">
-  <b>Previous:</b> <a href="ASCOM-Integration">ASCOM Integration</a> | <b>Next:</b> <a href="Manual-Operation">Manual Operation</a>
+  <b>Previous:</b> <a href="Windows-Application">Windows Application</a> | <b>Next:</b> <a href="Manual-Operation">Manual Operation</a>
 </div>
 
 ---

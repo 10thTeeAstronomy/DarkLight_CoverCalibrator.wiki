@@ -1,10 +1,10 @@
 # 🐧 INDI Driver Version History
 <a name="top"></a>
 
-## v0.2
+## v0.2:
 - Added heater controls
 
-## v0.1
+## v0.1:
 - Initial INDI driver released for DarkLight Cover Calibrator
 
 ---
